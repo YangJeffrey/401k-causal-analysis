@@ -1,0 +1,27 @@
+Codebook for the dataset 401k.csv
+This dataset contains the following variables:
+1. p401 : participation in 401(k)
+2. e401 : eligibility for 401(k)
+3. a401 : 401(k) assets
+4. tw : total wealth (in US $)
+5. tfa : financial assets (in US $)
+6. net_tfa : net financial assets (in US $)
+7. nifa : non-401k financial assets (in US $)
+8. net_nifa : net non-401k financial assets
+9. net_n401 : net non-401(k) assets (in US $)
+10. ira : individual retirement account (IRA)
+11. inc : income (in US $)
+12. age : age
+13. fsize : family size
+14. marr : married
+15. pira : participation in IRA
+16. db : defined benefit pension
+17. hown : home owner
+18. educ : education (in years)
+19. male : male
+20. twoearn : two earners
+21. nohs, hs, smcol, col : dummies for education: no high-school, high-school, some
+college, college
+22. hmort : home mortage (in US $)
+23. hequity : home equity (in US $)
+24. hval : home value (in US $)

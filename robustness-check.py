@@ -52,5 +52,5 @@ def main():
 
     print(f"Naive Estimated ATE: ${ate:,.2f}")
 
-    if __name__ == "__main__":
-        main()
+if __name__ == "__main__":
+    main()

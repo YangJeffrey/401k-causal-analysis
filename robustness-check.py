@@ -93,6 +93,15 @@ def main():
 
     print(f"Estimated ATE (eligibility-restricted sample): ${ate:,.2f}")
 
+    #check covariate balance in eligible sample
+    for var in feature_cols:
+        treated_group = df_eligible[df_eligible[treatment_var] == 1][var]
+        control_group = df_eligible[df_eligible[treatment_var] == 0][var]
+        treated_mean = treated_group.mean()
+        control_mean = control_group.mean()
+        diff = treated_mean - control_mean
+        print(f"Covariate: {var}, Treated Mean: {treated_mean:.2f}, Control Mean: {control_mean:.2f}, Difference: {diff:.2f}")
+
 
 if __name__ == "__main__":
     main()
